@@ -1,0 +1,50 @@
+# Built output
+/build
+/captures
+
+# Gradle
+.gradle/
+gradle-app.setting
+!gradle-wrapper.jar
+.gradletasknamecache
+
+# Local configuration
+local.properties
+*.local.properties
+
+# Android Studio / IntelliJ IDEA
+*.iml
+.idea/
+!.idea/scopes/
+!.idea/dictionaries/
+!.idea/vcs.xml
+!.idea/jsLibraryMappings.xml
+!.idea/codeStyles/
+.externalNativeBuild/
+.cxx/
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Keystore / signing
+*.jks
+*.keystore
+keystore.properties
+
+# Kotlin
+*.class
+
+# Logs
+*.log
+logs/
+
+# Generated files
+gen/
+out/

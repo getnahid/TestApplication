@@ -1,0 +1,44 @@
+# Built output
+/build/
+
+# Generated source files
+/src/main/java/generated/
+
+# Test results & reports
+/reports/
+/test-results/
+
+# Android generated
+/src/main/assets/
+/src/main/res/raw/
+
+# APKs & bundles
+*.apk
+*.aab
+*.ap_
+
+# Mapping / ProGuard
+/mapping.txt
+/seeds.txt
+/usage.txt
+*.map
+
+# Signing
+*.jks
+*.keystore
+keystore.properties
+
+# Lint
+lint-results*
+lint-report*
+baseline.xml
+
+# Profiling
+*.hprof
+
+# Native build
+.externalNativeBuild/
+.cxx/
+
+# Kotlin incremental compilation cache
+/kotlin/
